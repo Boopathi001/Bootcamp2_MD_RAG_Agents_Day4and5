@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.mcp.json
+.claude/settings.local.json
+
+# Test output
+reports/
+*.log
+.playwright-mcp/
+
+# Python RAG workspace
+rag/.venv/
+rag/chroma_db/
+rag/.venv/
+rag/chroma_db/
+__pycache__/

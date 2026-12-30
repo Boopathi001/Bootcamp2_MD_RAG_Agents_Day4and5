@@ -1,0 +1,8 @@
+{
+  "Product page shows the same name and price as the card": { "product": "Nokia lumia 1520" },
+  "Selecting a product image opens the product page": { "product": "Nokia lumia 1520" },
+  "Home returns from a product page to the catalogue": {
+    "productPath": "/prod.html?idp_=1",
+    "productCount": 9
+  }
+}

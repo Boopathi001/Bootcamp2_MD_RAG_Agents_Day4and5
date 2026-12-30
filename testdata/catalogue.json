@@ -1,0 +1,7 @@
+{
+  "First page of all products shows 9 products": { "productCount": 9 },
+  "Next shows the remaining products": { "productCount": 6 },
+  "A category can be selected with the keyboard": {
+    "products": ["Samsung galaxy s6", "Nokia lumia 1520", "Nexus 6", "Samsung galaxy s7", "Iphone 6 32gb", "Sony xperia z5", "HTC One M9"]
+  }
+}
